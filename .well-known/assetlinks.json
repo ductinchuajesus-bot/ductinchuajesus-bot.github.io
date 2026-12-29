@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ductinchuajesus_bot.twa",
+        "sha256_cert_fingerprints": ["82:50:31:E8:1D:1F:D0:C9:6E:5C:F6:AA:6E:8F:07:51:79:E9:1C:ED:F0:FF:60:ED:6C:68:25:1D:57:E1:C1:37"]
+      }
+    }]
